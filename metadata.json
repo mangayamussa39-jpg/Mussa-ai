@@ -1,0 +1,8 @@
+
+{
+  "name": "Gemini Voice & Text Explorer",
+  "description": "A high-performance real-time AI companion powered by Gemini, featuring both low-latency voice interaction and advanced text-based chat capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
